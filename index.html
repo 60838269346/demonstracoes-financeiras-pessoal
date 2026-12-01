@@ -244,7 +244,7 @@
                         <optgroup label="Despesas">
                             <option value="Aluguel">Aluguel</option>
                             <option value="Contas Básicas">Contas Básicas</option>
-                            <option value="Supermercado">Supermercado</option>
+                            <option value="Transplante">Tranplante</option>
                             <option value="Cartão Itau">Cartão Itau</option>
                             <option value="Cartão Mercado pago">Cartão Mercado pago</option>
                             <option value="Cartão Inter">Cartão Inter</option>
@@ -344,9 +344,9 @@
     <script>
         const mesesAno = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho', 'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro'];
         const contasReceita = ['Salário', 'Outras Receitas', 'clientex externos'];
-        const contasDespesa = ['Aluguel', 'Contas Básicas', 'Supermercado', 'Cartão Itau', 'Cartão Mercado pago', 'Cartão Inter', 'Cartão magalu', 'Lazer / Variados', 'Semana 01', 'Semana 02', 'Semana 03', 'Semana 04', 'Guardar'];
+        const contasDespesa = ['Aluguel', 'Contas Básicas', 'Transplante', 'Cartão Itau', 'Cartão Mercado pago', 'Cartão Inter', 'Cartão magalu', 'Lazer / Variados', 'Semana 01', 'Semana 02', 'Semana 03', 'Semana 04', 'Guardar'];
         
-        const despesasFixasBase = ['Aluguel', 'Contas Básicas', 'Supermercado', 'Cartão Itau', 'Cartão Mercado pago', 'Cartão Inter', 'Cartão magalu'];
+        const despesasFixasBase = ['Aluguel', 'Contas Básicas', 'Transplante', 'Cartão Itau', 'Cartão Mercado pago', 'Cartão Inter', 'Cartão magalu'];
         const despesasSemanaisBase = ['Lazer / Variados', 'Semana 01', 'Semana 02', 'Semana 03', 'Semana 04'];
 
         let orcamentos = JSON.parse(localStorage.getItem('fin_orcamentos')) || [];
@@ -521,7 +521,7 @@
             criarLinhaHorizontal('Total de Despesas', '', 'total_despesas', true);
             criarLinhaHorizontal('Aluguel', 'Aluguel', 'categoria');
             criarLinhaHorizontal('Contas Básicas', 'Contas Básicas', 'categoria');
-            criarLinhaHorizontal('Supermercado', 'Supermercado', 'categoria');
+            criarLinhaHorizontal('Transplante', 'Transplante', 'categoria');
             criarLinhaHorizontal('Cartão Itau', 'Cartão Itau', 'categoria');
             criarLinhaHorizontal('Cartão Mercado pago', 'Cartão Mercado pago', 'categoria');
             criarLinhaHorizontal('Cartão Inter', 'Cartão Inter', 'categoria');
